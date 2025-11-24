@@ -7,6 +7,10 @@ export default function ComparisonSection() {
   const { language } = useContext(LanguageContext);
   const t = translations[language];
 
+  // Update comparison title and labels
+  const comparisonTitle = language === "vi" ? "ePACK vs Realtime QR Scanning" : "ePACK vs Realtime QR Scanning";
+  const competitorLabel = language === "vi" ? "Realtime QR scanning" : "Realtime QR scanning";
+
   const comparisonData = [
     {
       criteria: language === "vi" ? "Năng Suất" : "Productivity",
@@ -75,7 +79,7 @@ export default function ComparisonSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            {t.comparison.title}
+            {comparisonTitle}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {language === "vi"
@@ -93,7 +97,7 @@ export default function ComparisonSection() {
                   {t.comparison.criteria}
                 </th>
                 <th className="px-6 py-4 text-left font-bold">
-                  {t.comparison.competitor}
+                  {competitorLabel}
                 </th>
                 <th className="px-6 py-4 text-left font-bold text-secondary">
                   {t.comparison.epack}

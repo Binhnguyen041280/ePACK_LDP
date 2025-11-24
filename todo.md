@@ -68,3 +68,10 @@
 - [x] Cap nhat FeaturesSection.tsx - 4 tinh nang chinh
 - [x] Them "Loi ich" cho moi tinh nang
 - [x] Them benefit cho feature 2 (Tăng thêm độ tin cậy cho video bằng chứng) - mau xanh
+
+## Cap Nhat Comparison va Pricing
+
+- [x] Cap nhat ComparisonSection title: ePACK vs Realtime QR Scanning
+- [x] Cap nhat ComparisonSection competitor label: Realtime QR scanning
+- [x] Cap nhat PricingSection Basic price: 129 -> 29.000 (VND)
+- [x] Cap nhat PricingSection Pro price: 199 -> 249.000 (VND)

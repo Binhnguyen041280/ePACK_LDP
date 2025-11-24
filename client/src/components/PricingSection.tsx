@@ -20,7 +20,7 @@ export default function PricingSection() {
     },
     {
       name: t.pricing.basic,
-      price: "129",
+      price: "29.000",
       description: t.pricing.basicDesc,
       features: t.pricing.basicFeatures.split(", "),
       cta: t.pricing.upgrade,
@@ -29,7 +29,7 @@ export default function PricingSection() {
     },
     {
       name: t.pricing.pro,
-      price: "199",
+      price: "249.000",
       description: t.pricing.proDesc,
       features: t.pricing.proFeatures.split(", "),
       cta: t.pricing.cta,
