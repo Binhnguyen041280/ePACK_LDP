@@ -79,3 +79,8 @@
 - [x] Cap nhat Training Time: 30 phut -> 5 phut
 - [x] Cap nhat Missed Orders: 0% -> 0.1%
 - [x] Cap nhat Summary Box label: Doi Thu -> Realtime QR Scanning
+
+- [x] Bo Summary Box tu ComparisonSection (vi mo ho khong chac chan)
+- [x] Cap nhat Starter plan: Custom Mode Only, Max 5 cameras
+- [x] Cap nhat Pro plan: All Mode (Default + Custom), Max 10 cameras
+- [x] Cap nhat i18n.ts pricing descriptions

@@ -168,57 +168,7 @@ export default function ComparisonSection() {
           ))}
         </div>
 
-        {/* Summary Box */}
-        <div className="mt-16 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-xl p-8 border border-primary/20">
-          <h3 className="text-2xl font-bold text-foreground mb-4">
-            {language === "vi" ? "Tóm Tắt" : "Summary"}
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div>
-              <h4 className="font-bold text-foreground mb-2">
-                {language === "vi" ? "Chi Phí Vận Hành/Tháng" : "Monthly Operating Cost"}
-              </h4>
-              <p className="text-sm text-muted-foreground mb-2">
-                {language === "vi" ? "Realtime QR Scanning:" : "Realtime QR Scanning:"}
-              </p>
-              <p className="text-lg font-bold text-foreground">761-1.011k</p>
-              <p className="text-sm text-muted-foreground mt-2">
-                {language === "vi" ? "ePACK:" : "ePACK:"}
-              </p>
-              <p className="text-lg font-bold text-primary">359-404k</p>
-            </div>
-            <div>
-              <h4 className="font-bold text-foreground mb-2">
-                {language === "vi" ? "Chi Phí Vận Hành/Năm" : "Annual Operating Cost"}
-              </h4>
-              <p className="text-sm text-muted-foreground mb-2">
-                {language === "vi" ? "Đối Thủ:" : "Competitor:"}
-              </p>
-              <p className="text-lg font-bold text-foreground">9.1-12.1M</p>
-              <p className="text-sm text-muted-foreground mt-2">
-                {language === "vi" ? "ePACK:" : "ePACK:"}
-              </p>
-              <p className="text-lg font-bold text-primary">4.3-4.8M</p>
-            </div>
-            <div>
-              <h4 className="font-bold text-foreground mb-2">
-                {language === "vi" ? "ROI" : "ROI"}
-              </h4>
-              <p className="text-sm text-muted-foreground mb-2">
-                {language === "vi"
-                  ? "Hoàn vốn đầu tư ban đầu:"
-                  : "Break-even initial investment:"}
-              </p>
-              <p className="text-lg font-bold text-secondary">3-6 tháng</p>
-              <p className="text-sm text-muted-foreground mt-2">
-                {language === "vi"
-                  ? "Tiết kiệm hàng năm:"
-                  : "Annual savings:"}
-              </p>
-              <p className="text-lg font-bold text-primary">4.8-7.3M</p>
-            </div>
-          </div>
-        </div>
+
       </div>
     </section>
   );
