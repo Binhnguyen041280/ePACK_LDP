@@ -107,6 +107,7 @@ export const translations = {
       
       feature2Title: "Ứng Dụng Tự Tìm Mã QR – Giống Cách Sàn Đang Làm",
       feature2Desc: "Ứng dụng tự quét và tìm QR của đơn hàng trong video. Hoạt động giống hệ thống tự động của các sàn — như bộ 'lọc trước' để giúp bạn hạn chế rủi ro bị sàn từ chối do video không rõ mã vận đơn.",
+      feature2Benefit: "Tăng thêm độ tin cậy cho video bằng chứng.",
       
       feature3Title: "Chọn Cách Lưu Dữ Liệu: Local hoặc Cloud",
       feature3Desc: "Bạn có thể chọn lưu toàn bộ video trên máy tính (bảo mật cao hơn, chỉ bạn biết) hoặc trên Google Drive (tiện truy cập từ nhiều nơi). Luôn kiểm soát dữ liệu của mình — không phụ thuộc mạng, không lo mất dữ liệu.",
@@ -243,6 +244,7 @@ export const translations = {
       
       feature2Title: "App Auto-Finds QR Codes – Like E-Commerce Platforms",
       feature2Desc: "App auto-scans and finds QR codes in your videos. Works like e-commerce platforms' auto-detection — a 'pre-filter' to reduce risk of rejection due to unclear shipping codes.",
+      feature2Benefit: "Increases credibility of your evidence videos.",
       
       feature3Title: "Choose How to Save: Local or Cloud",
       feature3Desc: "Choose to save all videos on your computer (more secure, only you know) or Google Drive (easy access anywhere). Always control your data — no network dependency, no data loss worries.",

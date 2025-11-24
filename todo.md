@@ -67,3 +67,4 @@
 - [x] Cap nhat i18n.ts (Viet + Anh) - phien ban song ngu chinh xac
 - [x] Cap nhat FeaturesSection.tsx - 4 tinh nang chinh
 - [x] Them "Loi ich" cho moi tinh nang
+- [x] Them benefit cho feature 2 (Tăng thêm độ tin cậy cho video bằng chứng) - mau xanh
