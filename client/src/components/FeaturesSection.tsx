@@ -6,8 +6,8 @@ import {
   Zap,
   Wifi,
   Lightbulb,
-  BarChart3,
   Expand,
+  Lock,
 } from "lucide-react";
 
 export default function FeaturesSection() {
@@ -20,48 +20,48 @@ export default function FeaturesSection() {
       title: language === "vi" ? "Batch Video Processing" : "Batch Video Processing",
       description:
         language === "vi"
-          ? "Camera quay liên tục (30fps), xử lý batch cuối ca, không cần feedback realtime"
-          : "Continuous recording (30fps), end-of-shift processing, no real-time feedback needed",
-    },
-    {
-      icon: Lightbulb,
-      title: language === "vi" ? "AI Phát Hiện Lỗi" : "AI Error Detection",
-      description:
-        language === "vi"
-          ? "Phát hiện QR mờ, nhận diện sản phẩm thiếu, cảnh báo gian lận"
-          : "Detect blurry QR codes, identify missing products, fraud alerts",
-    },
-    {
-      icon: Wifi,
-      title: language === "vi" ? "Offline-First" : "Offline-First",
-      description:
-        language === "vi"
-          ? "Quay local, upload batch. Làm được khi mất mạng. Uptime 99.9%"
-          : "Local recording, batch upload. Works offline. 99.9% uptime",
+          ? "Camera quay liên tục (30fps). Hệ thống tự động xử lý batch khi có file video mới, không cần chờ cuối ca"
+          : "Continuous recording (30fps). System auto-processes batch when new video arrives, no waiting",
     },
     {
       icon: Zap,
       title: language === "vi" ? "Multi-Pass QR Detection" : "Multi-Pass QR Detection",
       description:
         language === "vi"
-          ? "3 lần xử lý: Tìm QR, nhận diện sản phẩm, phát hiện lỗi. Accuracy 99.9%"
-          : "3-pass processing: Find QR, identify products, detect errors. 99.9% accuracy",
+          ? "Cơ chế tìm QR qua nhiều bước lọc của sàn. Accuracy 99.9% - Tự động hoá nhận diện QR để xác nhận case xử lý"
+          : "Multi-step QR filtering mechanism. 99.9% accuracy - Automate QR detection to confirm case handling",
     },
     {
-      icon: BarChart3,
-      title: language === "vi" ? "Dashboard Realtime" : "Real-time Dashboard",
+      icon: Wifi,
+      title: language === "vi" ? "Offline-First" : "Offline-First",
       description:
         language === "vi"
-          ? "Hiển thị số đơn đã detect, thống kê năng suất, cảnh báo lỗi"
-          : "Show detected orders, productivity stats, error alerts",
+          ? "Quay local, upload batch. Làm được khi mất mạng. Uptime 99.9% - Dữ liệu luôn được bảo vệ"
+          : "Local recording, batch upload. Works offline. 99.9% uptime - Data always protected",
+    },
+    {
+      icon: Lightbulb,
+      title: language === "vi" ? "Tự Động Hoá Nhận Diện" : "Automated Recognition",
+      description:
+        language === "vi"
+          ? "Tự động nhận diện QR để xác nhận đơn hàng. Tương tự các sàn TMĐT sử dụng tự động hoá nhận diện QR"
+          : "Auto QR recognition to confirm orders. Similar to e-commerce platforms using automated QR detection",
     },
     {
       icon: Expand,
       title: language === "vi" ? "Scalability" : "Scalability",
       description:
         language === "vi"
-          ? "Thêm camera → Quay luôn. Batch process tự nhận. Setup chỉ 5 phút"
-          : "Add camera → Auto recording. Batch process auto-detects. 5-min setup",
+          ? "Thêm camera → Quay luôn. Batch process tự nhận. Setup chỉ 5 phút - Dễ dàng mở rộng từ 1 bàn lên 20 bàn"
+          : "Add camera → Auto recording. Batch process auto-detects. 5-min setup - Scale from 1 to 20 stations easily",
+    },
+    {
+      icon: Lock,
+      title: language === "vi" ? "Bảo Mật Dữ Liệu" : "Data Security",
+      description:
+        language === "vi"
+          ? "Mã hoá end-to-end, backup tự động, compliance GDPR - Dữ liệu seller được bảo vệ tối đa"
+          : "End-to-end encryption, auto backup, GDPR compliant - Maximum seller data protection",
     },
   ];
 
@@ -70,7 +70,7 @@ export default function FeaturesSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            {t.solution.benefits}
+            {language === "vi" ? "Tính Năng Chính" : "Key Features"}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {t.solution.description}

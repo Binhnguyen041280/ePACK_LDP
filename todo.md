@@ -56,3 +56,13 @@
 - [x] Them video demo vao Hero Section
 - [x] Kiem tra video player responsive
 - [ ] Them video URL (YouTube/Vimeo) - Can update voi URL thuc te
+
+## Cap Nhat Mo Ta Tinh Nang
+
+- [x] Cap nhat Batch Video Processing description
+- [x] Cap nhat Multi-Pass QR Detection description
+- [x] Xoa Dashboard Realtime (khong co tinh nang nay)
+- [x] Them tinh nang "Tự Động Hoá Nhận Diện"
+- [x] Them tinh nang "Bảo Mật Dữ Liệu"
+- [x] Cap nhat i18n.ts (Viet + Anh)
+- [x] Cap nhat FeaturesSection.tsx

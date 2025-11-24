@@ -43,8 +43,8 @@ export const translations = {
       howItWorks: "Cách Hoạt Động",
       step1: "Camera quay liên tục (30fps) quá trình đóng gói",
       step2: "Seller chỉ cần đóng gói bình thường (không cần tương tác)",
-      step3: "Cuối ca làm: Click 1 nút → AI xử lý batch toàn bộ video",
-      step4: "Tự động phát hiện QR, nhận diện sản phẩm, cảnh báo lỗi",
+      step3: "Hệ thống tự động xử lý batch khi có file video mới",
+      step4: "Tự động nhận diện QR và xác nhận đơn hàng",
       benefits: "Lợi Ích",
       benefit1: "Tăng năng suất 25-35% (40 đơn/giờ → 50-55 đơn/giờ)",
       benefit2: "Giảm stress 70% (không beep, không mỏi mắt)",
@@ -52,7 +52,7 @@ export const translations = {
       benefit4: "Tiết kiệm chi phí 60% (điện, storage, mặt bằng, phần mềm)",
       benefit5: "Đầu tư ban đầu thấp 70% (chỉ cần camera, không cần PC/scanner mỗi bàn)",
       benefit6: "Làm được cả khi mất mạng (offline-first)",
-      benefit7: "AI tự động phát hiện lỗi (batch analysis)",
+      benefit7: "Tự động hoá nhận diện QR để xác nhận case xử lý",
     },
     // Comparison
     comparison: {
@@ -93,7 +93,7 @@ export const translations = {
       enterpriseDesc: "Unlimited storage",
       freeFeatures: "Batch processing cơ bản (chỉ tìm QR)",
       basicFeatures: "Batch AI cơ bản",
-      proFeatures: "Batch AI nâng cao, Multi-pass QR detection (99.9%), Phát hiện lỗi đóng gói, Cảnh báo gian lận, Offline mode + Auto sync, Hỗ trợ 5 bàn",
+      proFeatures: "Batch AI nâng cao, Multi-pass QR detection (99.9%), Tự động hoá nhận diện QR, Offline mode + Auto sync, Hỗ trợ 5 bàn",
       enterpriseFeatures: "Advanced AI + API, Dedicated support, Custom integration",
       target100: "100-300 đơn/tháng",
       target300: "300-1.000 đơn/tháng",
@@ -162,8 +162,8 @@ export const translations = {
       howItWorks: "How It Works",
       step1: "Camera records continuously (30fps) during packing",
       step2: "Sellers just pack normally (no interaction needed)",
-      step3: "End of shift: Click 1 button → AI processes all videos",
-      step4: "Auto-detect QR codes, identify products, alert errors",
+      step3: "System auto-processes batch when new video file arrives",
+      step4: "Auto-detect QR codes and confirm orders",
       benefits: "Benefits",
       benefit1: "Boost productivity 25-35% (40 orders/hour → 50-55 orders/hour)",
       benefit2: "Reduce stress 70% (no beep, no eye strain)",
@@ -171,7 +171,7 @@ export const translations = {
       benefit4: "Save 60% costs (electricity, storage, rent, software)",
       benefit5: "70% lower initial investment (just cameras, no PC/scanner per station)",
       benefit6: "Works offline (offline-first)",
-      benefit7: "AI auto-detects errors (batch analysis)",
+      benefit7: "Automate QR detection to confirm case handling",
     },
     // Comparison
     comparison: {
@@ -208,11 +208,11 @@ export const translations = {
       upgrade: "Upgrade",
       freeDesc: "Google Drive 15GB (seller managed)",
       basicDesc: "5GB ePACK cloud",
-      proDesc: "20GB ePACK cloud (~10,000 orders)",
+      proDesc: "20GB ePACK cloud (enough for ~10,000 orders)",
       enterpriseDesc: "Unlimited storage",
       freeFeatures: "Basic batch processing (QR detection only)",
       basicFeatures: "Basic batch AI",
-      proFeatures: "Advanced batch AI, Multi-pass QR detection (99.9%), Error detection, Fraud alerts, Offline mode + Auto sync, Support 5 stations",
+      proFeatures: "Advanced batch AI, Multi-pass QR detection (99.9%), Automated QR recognition, Offline mode + Auto sync, Support 5 stations",
       enterpriseFeatures: "Advanced AI + API, Dedicated support, Custom integration",
       target100: "100-300 orders/month",
       target300: "300-1,000 orders/month",
@@ -238,5 +238,3 @@ export const translations = {
     },
   },
 };
-
-export type TranslationKey = keyof typeof translations.vi;
