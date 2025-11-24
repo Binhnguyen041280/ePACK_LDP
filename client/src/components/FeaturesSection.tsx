@@ -3,65 +3,39 @@ import { LanguageContext } from "@/contexts/LanguageContext";
 import { translations } from "@/lib/i18n";
 import {
   Video,
-  Zap,
-  Wifi,
-  Lightbulb,
-  Expand,
-  Lock,
+  QrCode,
+  HardDrive,
+  Plus,
 } from "lucide-react";
 
 export default function FeaturesSection() {
   const { language } = useContext(LanguageContext);
   const t = translations[language];
+  const f = t.features;
 
   const features = [
     {
       icon: Video,
-      title: language === "vi" ? "Batch Video Processing" : "Batch Video Processing",
-      description:
-        language === "vi"
-          ? "Camera quay liên tục (30fps). Hệ thống tự động xử lý batch khi có file video mới, không cần chờ cuối ca"
-          : "Continuous recording (30fps). System auto-processes batch when new video arrives, no waiting",
+      title: f.feature1Title,
+      description: f.feature1Desc,
+      benefit: f.feature1Benefit,
     },
     {
-      icon: Zap,
-      title: language === "vi" ? "Multi-Pass QR Detection" : "Multi-Pass QR Detection",
-      description:
-        language === "vi"
-          ? "Cơ chế tìm QR qua nhiều bước lọc của sàn. Accuracy 99.9% - Tự động hoá nhận diện QR để xác nhận case xử lý"
-          : "Multi-step QR filtering mechanism. 99.9% accuracy - Automate QR detection to confirm case handling",
+      icon: QrCode,
+      title: f.feature2Title,
+      description: f.feature2Desc,
     },
     {
-      icon: Wifi,
-      title: language === "vi" ? "Offline-First" : "Offline-First",
-      description:
-        language === "vi"
-          ? "Quay local, upload batch. Làm được khi mất mạng. Uptime 99.9% - Dữ liệu luôn được bảo vệ"
-          : "Local recording, batch upload. Works offline. 99.9% uptime - Data always protected",
+      icon: HardDrive,
+      title: f.feature3Title,
+      description: f.feature3Desc,
+      benefit: f.feature3Benefit,
     },
     {
-      icon: Lightbulb,
-      title: language === "vi" ? "Tự Động Hoá Nhận Diện" : "Automated Recognition",
-      description:
-        language === "vi"
-          ? "Tự động nhận diện QR để xác nhận đơn hàng. Tương tự các sàn TMĐT sử dụng tự động hoá nhận diện QR"
-          : "Auto QR recognition to confirm orders. Similar to e-commerce platforms using automated QR detection",
-    },
-    {
-      icon: Expand,
-      title: language === "vi" ? "Scalability" : "Scalability",
-      description:
-        language === "vi"
-          ? "Thêm camera → Quay luôn. Batch process tự nhận. Setup chỉ 5 phút - Dễ dàng mở rộng từ 1 bàn lên 20 bàn"
-          : "Add camera → Auto recording. Batch process auto-detects. 5-min setup - Scale from 1 to 20 stations easily",
-    },
-    {
-      icon: Lock,
-      title: language === "vi" ? "Bảo Mật Dữ Liệu" : "Data Security",
-      description:
-        language === "vi"
-          ? "Mã hoá end-to-end, backup tự động, compliance GDPR - Dữ liệu seller được bảo vệ tối đa"
-          : "End-to-end encryption, auto backup, GDPR compliant - Maximum seller data protection",
+      icon: Plus,
+      title: f.feature4Title,
+      description: f.feature4Desc,
+      benefit: f.feature4Benefit,
     },
   ];
 
@@ -77,7 +51,7 @@ export default function FeaturesSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {features.map((feature, index) => {
             const Icon = feature.icon;
             return (
@@ -88,12 +62,19 @@ export default function FeaturesSection() {
                 <div className="w-12 h-12 bg-gradient-to-br from-primary to-primary/70 rounded-lg flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-foreground mb-2">
+                <h3 className="text-xl font-bold text-foreground mb-3">
                   {feature.title}
                 </h3>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-muted-foreground leading-relaxed mb-4">
                   {feature.description}
                 </p>
+                {feature.benefit && (
+                  <div className="pt-4 border-t border-border">
+                    <p className="text-sm font-semibold text-primary">
+                      ✨ {feature.benefit}
+                    </p>
+                  </div>
+                )}
               </div>
             );
           })}

@@ -62,7 +62,8 @@
 - [x] Cap nhat Batch Video Processing description
 - [x] Cap nhat Multi-Pass QR Detection description
 - [x] Xoa Dashboard Realtime (khong co tinh nang nay)
-- [x] Them tinh nang "Tự Động Hoá Nhận Diện"
-- [x] Them tinh nang "Bảo Mật Dữ Liệu"
-- [x] Cap nhat i18n.ts (Viet + Anh)
-- [x] Cap nhat FeaturesSection.tsx
+- [x] Them tinh nang "Tự Động Hoá Nhận Diện" (sau do xoa)
+- [x] Them tinh nang "Bảo Mật Dữ Liệu" (sau do xoa)
+- [x] Cap nhat i18n.ts (Viet + Anh) - phien ban song ngu chinh xac
+- [x] Cap nhat FeaturesSection.tsx - 4 tinh nang chinh
+- [x] Them "Loi ich" cho moi tinh nang

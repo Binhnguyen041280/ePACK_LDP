@@ -99,6 +99,23 @@ export const translations = {
       target300: "300-1.000 đơn/tháng",
       target1000: ">1.000 đơn/tháng",
     },
+    // Features - New
+    features: {
+      feature1Title: "Đóng Gói Thả Ga – Để ePACK Lo",
+      feature1Desc: "Bạn cứ đóng hàng như mọi ngày. Camera quay lại, hệ thống tự xử lý video trong vòng 1 giờ. Không cần bấm nút, không cần chờ, không phải làm gì thêm.",
+      feature1Benefit: "Tăng tốc độ đóng gói 25-35%, nhân viên không bị stress từ tiếng beep liên tục.",
+      
+      feature2Title: "Ứng Dụng Tự Tìm Mã QR – Giống Cách Sàn Đang Làm",
+      feature2Desc: "Ứng dụng tự quét và tìm QR của đơn hàng trong video. Hoạt động giống hệ thống tự động của các sàn — như bộ 'lọc trước' để giúp bạn hạn chế rủi ro bị sàn từ chối do video không rõ mã vận đơn.",
+      
+      feature3Title: "Chọn Cách Lưu Dữ Liệu: Local hoặc Cloud",
+      feature3Desc: "Bạn có thể chọn lưu toàn bộ video trên máy tính (bảo mật cao hơn, chỉ bạn biết) hoặc trên Google Drive (tiện truy cập từ nhiều nơi). Luôn kiểm soát dữ liệu của mình — không phụ thuộc mạng, không lo mất dữ liệu.",
+      feature3Benefit: "Dữ liệu an toàn, làm việc được cả khi mất mạng, không bao giờ lo vì bị lộ thông tin hoạt động của doanh nghiệp.",
+      
+      feature4Title: "Thêm Bàn Lúc Nào Cũng Được",
+      feature4Desc: "Muốn mở thêm bàn đóng hàng? Chỉ cần thêm camera. Setup 5 phút — đơn giản như cắm thêm nồi cơm. Hệ thống tự nhận diện bàn mới, không cần cài đặt phức tạp.",
+      feature4Benefit: "Dễ dàng mở rộng kinh doanh từ 1 bàn lên 5, 10, 20 bàn mà không cần đầu tư lớn.",
+    },
     // Footer
     footer: {
       company: "Công Ty",
@@ -217,6 +234,23 @@ export const translations = {
       target100: "100-300 orders/month",
       target300: "300-1,000 orders/month",
       target1000: ">1,000 orders/month",
+    },
+    // Features - New
+    features: {
+      feature1Title: "Pack Freely – Let ePACK Handle It",
+      feature1Desc: "Just pack normally. Camera records, system auto-processes video within 1 hour. No buttons to press, no waiting, nothing extra to do.",
+      feature1Benefit: "Boost packing speed 25-35%, employees stress-free from constant beeping.",
+      
+      feature2Title: "App Auto-Finds QR Codes – Like E-Commerce Platforms",
+      feature2Desc: "App auto-scans and finds QR codes in your videos. Works like e-commerce platforms' auto-detection — a 'pre-filter' to reduce risk of rejection due to unclear shipping codes.",
+      
+      feature3Title: "Choose How to Save: Local or Cloud",
+      feature3Desc: "Choose to save all videos on your computer (more secure, only you know) or Google Drive (easy access anywhere). Always control your data — no network dependency, no data loss worries.",
+      feature3Benefit: "Secure data, works offline, never worry about business activity exposure.",
+      
+      feature4Title: "Add Stations Anytime",
+      feature4Desc: "Want to add more packing stations? Just add a camera. 5-min setup — as simple as plugging in a rice cooker. System auto-detects new stations, no complex configuration needed.",
+      feature4Benefit: "Easy business expansion from 1 to 5, 10, 20 stations without huge investment.",
     },
     // Footer
     footer: {
