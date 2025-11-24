@@ -75,3 +75,7 @@
 - [x] Cap nhat ComparisonSection competitor label: Realtime QR scanning
 - [x] Cap nhat PricingSection Basic price: 129 -> 29.000 (VND)
 - [x] Cap nhat PricingSection Pro price: 199 -> 249.000 (VND)
+
+- [x] Cap nhat Training Time: 30 phut -> 5 phut
+- [x] Cap nhat Missed Orders: 0% -> 0.1%
+- [x] Cap nhat Summary Box label: Doi Thu -> Realtime QR Scanning

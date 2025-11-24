@@ -26,15 +26,15 @@ export default function ComparisonSection() {
     },
     {
       criteria: language === "vi" ? "Training Time" : "Training Time",
-      competitor: "30 phút",
+      competitor: "5 phút",
       epack: "5 phút",
-      advantage: "-83%",
+      advantage: "0%",
     },
     {
       criteria: language === "vi" ? "Bỏ Sót Đơn" : "Missed Orders",
       competitor: "1-5%",
-      epack: "0%",
-      advantage: "100% coverage",
+      epack: "0.1%",
+      advantage: "99.9% accuracy",
     },
     {
       criteria: language === "vi" ? "Chi Phí Thiết Bị" : "Equipment Cost",
@@ -179,7 +179,7 @@ export default function ComparisonSection() {
                 {language === "vi" ? "Chi Phí Vận Hành/Tháng" : "Monthly Operating Cost"}
               </h4>
               <p className="text-sm text-muted-foreground mb-2">
-                {language === "vi" ? "Đối Thủ:" : "Competitor:"}
+                {language === "vi" ? "Realtime QR Scanning:" : "Realtime QR Scanning:"}
               </p>
               <p className="text-lg font-bold text-foreground">761-1.011k</p>
               <p className="text-sm text-muted-foreground mt-2">
