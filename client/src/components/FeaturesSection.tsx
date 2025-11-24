@@ -24,6 +24,7 @@ export default function FeaturesSection() {
       icon: QrCode,
       title: f.feature2Title,
       description: f.feature2Desc,
+      benefit: f.feature2Benefit,
     },
     {
       icon: HardDrive,
