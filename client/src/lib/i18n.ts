@@ -20,7 +20,7 @@ export const translations = {
       stat2Value: "60%",
       stat3Label: "Độ Chính Xác",
       stat3Value: "99.9%",
-      ctaPrimary: "Dùng Thử Miễn Phí 30 Ngày",
+      ctaPrimary: "Dùng Thử Miễn Phí 14 Ngày",
       ctaSecondary: "Xem Demo Video",
       trustBadge: "✅ Hơn 500 seller đã chọn ePACK • Không cần thẻ tín dụng",
       demoText: "Xem Demo Video",
@@ -95,9 +95,9 @@ export const translations = {
       basicFeatures: "Batch AI cơ bản, Custom Mode",
       proFeatures: "Batch AI nâng cao, Multi-pass QR detection (99.9%), Tự động hoá nhận diện QR, Offline mode + Auto sync, Default Mode + Custom Mode",
       enterpriseFeatures: "Advanced AI + API, Dedicated support, Custom integration",
-      target100: "100-300 đơn/tháng",
-      target300: "300-1.000 đơn/tháng",
-      target1000: ">1.000 đơn/tháng",
+      target100: "0-1.000 đơn/tháng",
+      target300: "trên 1.000 đơn/tháng",
+      target1000: "trên 10.000 đơn/tháng",
     },
     // Features - New
     features: {
@@ -157,7 +157,7 @@ export const translations = {
       stat2Value: "60%",
       stat3Label: "Accuracy",
       stat3Value: "99.9%",
-      ctaPrimary: "Start Free Trial 30 Days",
+      ctaPrimary: "Start Free Trial 14 Days",
       ctaSecondary: "Watch Demo Video",
       trustBadge: "✅ 500+ sellers trust ePACK • No credit card required",
       demoText: "Watch Demo Video",
@@ -232,9 +232,9 @@ export const translations = {
       basicFeatures: "Basic batch AI, Custom Mode",
       proFeatures: "Advanced batch AI, Multi-pass QR detection (99.9%), Automated QR recognition, Offline mode + Auto sync, Default Mode + Custom Mode",
       enterpriseFeatures: "Advanced AI + API, Dedicated support, Custom integration",
-      target100: "100-300 orders/month",
-      target300: "300-1,000 orders/month",
-      target1000: ">1,000 orders/month",
+      target100: "0-1,000 orders/month",
+      target300: "over 1,000 orders/month",
+      target1000: "over 10,000 orders/month",
     },
     // Features - New
     features: {

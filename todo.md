@@ -88,3 +88,8 @@
 - [x] Cap nhat Pricing display: Starter 29.000 ₫/30 ngày, Pro 249.000 ₫/30 ngày
 - [x] Them plan note: Starter plan - Custom Mode only, max 5 cameras
 - [x] Them plan note: Pro plan - Full automation with Default Mode, max 10 cameras
+
+- [x] Cap nhat CTA button: 30 Ngay -> 14 Ngay
+- [x] Cap nhat Starter target: 100-300 -> 0-1.000 don/thang
+- [x] Cap nhat Basic target: 300-1.000 -> tren 1.000 don/thang
+- [x] Cap nhat Pro target: >1.000 -> tren 10.000 don/thang
