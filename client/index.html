@@ -1,19 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 
   <head>
     <meta charset="UTF-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="description" content="ePACK - Giải pháp giám sát đóng gói thông minh. Tăng năng suất 25-35%, tiết kiệm 60% chi phí, môi trường làm việc nhân văn. Dùng thử miễn phí 30 ngày." />
+    <meta name="keywords" content="ePACK, đóng gói, batch processing, video processing, quản lý đơn hàng, seller, e-commerce" />
+    <meta name="author" content="ePACK Team" />
+    <meta property="og:title" content="ePACK - Đóng Hàng Thả Ga, Nghe Nhạc Đã Tai" />
+    <meta property="og:description" content="Giải pháp giám sát đóng gói thông minh. Tăng năng suất 25-35%, tiết kiệm 60% chi phí." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://epack.vn" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ePACK - Đóng Hàng Thả Ga, Nghe Nhạc Đã Tai" />
+    <meta name="twitter:description" content="Giải pháp giám sát đóng gói thông minh." />
+    
     <link rel="icon" type="image/png" href="%VITE_APP_LOGO%" />
     <link rel="apple-touch-icon" href="%VITE_APP_LOGO%" />
     <title>%VITE_APP_TITLE%</title>
-    <!-- Add Google Fonts here, example:
+    
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
   </head>
 
   <body>
@@ -23,6 +34,24 @@
       defer
       src="%VITE_ANALYTICS_ENDPOINT%/umami"
       data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ePACK",
+      "description": "Giải pháp giám sát đóng gói thông minh sử dụng Batch Video Processing",
+      "url": "https://epack.vn",
+      "applicationCategory": "BusinessApplication",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "VND",
+        "lowPrice": "0",
+        "highPrice": "499000"
+      }
+    }
+    </script>
   </body>
 
 </html>

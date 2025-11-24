@@ -1,0 +1,51 @@
+# ePACK Landing Page - TODO
+
+## Noi Dung & Cau Truc
+
+- [x] Soan thao noi dung chi tiet cho tung phan cua LP
+- [x] Xac dinh cau truc phan (sections) chinh cua LP
+- [x] Chuan bi du lieu so sanh (Batch vs Realtime)
+- [x] Chuan bi du lieu bang gia (Pricing Table)
+
+## Thiet Ke Giao Dien
+
+- [x] Chon color palette va typography
+- [x] Thiet ke header/navigation
+- [x] Thiet ke hero section
+- [x] Thiet ke features/benefits section
+- [x] Thiet ke comparison section (Batch vs Realtime)
+- [x] Thiet ke pricing section
+- [x] Thiet ke CTA (Call-to-Action) buttons
+- [x] Thiet ke footer
+
+## Phat Trien Frontend
+
+- [x] Cap nhat App.tsx voi theme va routing
+- [x] Xay dung Home.tsx (trang chinh)
+- [x] Tao component Header (song ngu Viet-Anh)
+- [x] Tao component Hero (song ngu Viet-Anh)
+- [x] Tao component Features
+- [x] Tao component Comparison (voi bang so sanh chi tiet)
+- [x] Tao component Pricing
+- [x] Tao component FAQ
+- [x] Tao component Footer
+- [x] Tao component CTA
+- [x] Them Language Toggle (Viet/Anh)
+- [x] Tao Language Context va i18n translations
+
+## Toi Uu Hoa & Hoan Thien
+
+- [x] Responsive design (mobile, tablet, desktop) - Da toi uu hoa
+- [ ] Kiem tra accessibility (a11y)
+- [x] Them micro-interactions (hover effects, transitions)
+- [ ] Toi uu hoa hieu suat (lazy loading images)
+- [ ] Kiem tra cross-browser compatibility
+- [ ] Kiem tra SEO meta tags
+- [ ] Kiem tra tat ca CTA links
+- [x] Kiem tra song ngu Viet-Anh tren tat ca trang
+
+## Ban Giao
+
+- [ ] Tao checkpoint cuoi cung
+- [ ] Chuan bi tai lieu huong dan
+- [ ] Ban giao ma nguon cho nguoi dung
