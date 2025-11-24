@@ -1,12 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Play } from "lucide-react";
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import { LanguageContext } from "@/contexts/LanguageContext";
 import { translations } from "@/lib/i18n";
+import VideoModal from "./VideoModal";
 
 export default function HeroSection() {
   const { language } = useContext(LanguageContext);
   const t = translations[language];
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
+
+  // Demo video URL - Replace with your actual YouTube/Vimeo URL
+  const demoVideoUrl = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
 
   return (
     <section id="home" className="relative overflow-hidden bg-white py-20 md:py-32">
@@ -77,6 +82,7 @@ export default function HeroSection() {
                 size="lg"
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary/5"
+                onClick={() => setIsVideoOpen(true)}
               >
                 <Play className="w-4 h-4 mr-2" />
                 {t.hero.ctaSecondary}
@@ -89,12 +95,15 @@ export default function HeroSection() {
             </p>
           </div>
 
-          {/* Right Visual */}
+          {/* Right Visual - Clickable Video Thumbnail */}
           <div className="relative h-96 md:h-full min-h-96">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/10 to-accent/20 rounded-2xl" />
-            <div className="absolute inset-4 bg-white rounded-xl shadow-2xl flex items-center justify-center">
+            <button
+              onClick={() => setIsVideoOpen(true)}
+              className="absolute inset-4 bg-white rounded-xl shadow-2xl flex items-center justify-center hover:shadow-3xl transition-shadow cursor-pointer group"
+            >
               <div className="text-center space-y-4">
-                <div className="w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto flex items-center justify-center">
+                <div className="w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Play className="w-10 h-10 text-white fill-white" />
                 </div>
                 <p className="text-muted-foreground font-medium">
@@ -104,10 +113,18 @@ export default function HeroSection() {
                   {t.hero.demoSubtext}
                 </p>
               </div>
-            </div>
+            </button>
           </div>
         </div>
       </div>
+
+      {/* Video Modal */}
+      <VideoModal
+        isOpen={isVideoOpen}
+        onClose={() => setIsVideoOpen(false)}
+        videoUrl={demoVideoUrl}
+        title={language === "vi" ? "Demo Video ePACK" : "ePACK Demo Video"}
+      />
     </section>
   );
 }

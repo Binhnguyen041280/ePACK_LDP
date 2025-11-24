@@ -49,3 +49,10 @@
 - [ ] Tao checkpoint cuoi cung
 - [ ] Chuan bi tai lieu huong dan
 - [ ] Ban giao ma nguon cho nguoi dung
+
+## Them Tinh Nang Moi
+
+- [x] Tao component VideoModal (modal video player)
+- [x] Them video demo vao Hero Section
+- [x] Kiem tra video player responsive
+- [ ] Them video URL (YouTube/Vimeo) - Can update voi URL thuc te
