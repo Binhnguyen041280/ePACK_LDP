@@ -84,3 +84,7 @@
 - [x] Cap nhat Starter plan: Custom Mode Only, Max 5 cameras
 - [x] Cap nhat Pro plan: All Mode (Default + Custom), Max 10 cameras
 - [x] Cap nhat i18n.ts pricing descriptions
+
+- [x] Cap nhat Pricing display: Starter 29.000 ₫/30 ngày, Pro 249.000 ₫/30 ngày
+- [x] Them plan note: Starter plan - Custom Mode only, max 5 cameras
+- [x] Them plan note: Pro plan - Full automation with Default Mode, max 10 cameras

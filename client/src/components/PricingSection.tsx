@@ -21,21 +21,25 @@ export default function PricingSection() {
     {
       name: t.pricing.basic,
       price: "29.000",
+      priceLabel: language === "vi" ? "₫/30 ngày" : "₫/30 days",
       description: t.pricing.basicDesc,
       features: t.pricing.basicFeatures.split(", "),
       cta: t.pricing.upgrade,
       highlighted: false,
       target: t.pricing.target100,
+      planNote: language === "vi" ? "Starter plan - Custom Mode only, max 5 cameras" : "Starter plan - Custom Mode only, max 5 cameras",
     },
     {
       name: t.pricing.pro,
       price: "249.000",
+      priceLabel: language === "vi" ? "₫/30 ngày" : "₫/30 days",
       description: t.pricing.proDesc,
       features: t.pricing.proFeatures.split(", "),
       cta: t.pricing.cta,
       highlighted: true,
       badge: t.pricing.recommended,
       target: t.pricing.target300,
+      planNote: language === "vi" ? "Pro plan - Full automation with Default Mode, max 10 cameras" : "Pro plan - Full automation with Default Mode, max 10 cameras",
     },
     {
       name: t.pricing.enterprise,
@@ -90,16 +94,21 @@ export default function PricingSection() {
                   <span className="text-4xl font-bold text-foreground">
                     {plan.price}
                   </span>
-                  {plan.price !== (language === "vi" ? "Tùy chỉnh" : "Custom") && (
+                  {plan.priceLabel && (
                     <span className="text-muted-foreground ml-2">
-                      {t.pricing.perMonth}
+                      {plan.priceLabel}
                     </span>
                   )}
                 </div>
 
-                <p className="text-sm text-muted-foreground mb-6">
+                <p className="text-sm text-muted-foreground mb-2">
                   {plan.description}
                 </p>
+                {plan.planNote && (
+                  <p className="text-xs text-muted-foreground mb-6 italic">
+                    {plan.planNote}
+                  </p>
+                )}
 
                 <Button
                   className={`w-full mb-6 ${
