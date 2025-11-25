@@ -10,15 +10,6 @@ export default function PricingSection() {
 
   const plans = [
     {
-      name: t.pricing.free,
-      price: "0",
-      description: t.pricing.freeDesc,
-      features: t.pricing.freeFeatures.split(", "),
-      cta: t.pricing.tryFree,
-      highlighted: false,
-      target: language === "vi" ? "Seller siêu nhỏ" : "Micro sellers",
-    },
-    {
       name: t.pricing.basic,
       price: "29.000",
       priceLabel: language === "vi" ? "₫/30 ngày" : "₫/30 days",
@@ -27,7 +18,7 @@ export default function PricingSection() {
       cta: t.pricing.upgrade,
       highlighted: false,
       target: t.pricing.target100,
-      planNote: language === "vi" ? "Starter plan - Custom Mode only, max 5 cameras" : "Starter plan - Custom Mode only, max 5 cameras",
+
     },
     {
       name: t.pricing.pro,
@@ -39,7 +30,7 @@ export default function PricingSection() {
       highlighted: true,
       badge: t.pricing.recommended,
       target: t.pricing.target300,
-      planNote: language === "vi" ? "Pro plan - Full automation with Default Mode, max 10 cameras" : "Pro plan - Full automation with Default Mode, max 10 cameras",
+
     },
     {
       name: t.pricing.enterprise,
@@ -101,14 +92,9 @@ export default function PricingSection() {
                   )}
                 </div>
 
-                <p className="text-sm text-muted-foreground mb-2">
+                <p className="text-sm text-muted-foreground mb-6">
                   {plan.description}
                 </p>
-                {plan.planNote && (
-                  <p className="text-xs text-muted-foreground mb-6 italic">
-                    {plan.planNote}
-                  </p>
-                )}
 
                 <Button
                   className={`w-full mb-6 ${

@@ -93,3 +93,9 @@
 - [x] Cap nhat Starter target: 100-300 -> 0-1.000 don/thang
 - [x] Cap nhat Basic target: 300-1.000 -> tren 1.000 don/thang
 - [x] Cap nhat Pro target: >1.000 -> tren 10.000 don/thang
+
+- [x] Bo goi Mien Phi (Free)
+- [x] Cap nhat Basic features: Custom Mode Only, Max 5 cameras
+- [x] Cap nhat Pro features: All Mode (Default + Custom), Max 10 cameras, Multi-pass QR detection (99.9%)
+- [x] Bo plan note cho Basic va Pro
+- [x] Bo cac features khong can: Tự động hoá nhận diện QR, Offline mode + Auto sync, Default Mode + Custom Mode
