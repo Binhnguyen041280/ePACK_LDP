@@ -52,12 +52,12 @@ export default function PricingSection() {
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {language === "vi"
-              ? "Chọn gói phù hợp với quy mô kinh doanh của bạn"
-              : "Choose the plan that fits your business scale"}
+              ? "Người bạn đồng hành cùng quý khách!"
+              : "Your trusted companion!"}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="flex flex-wrap justify-center gap-6">
           {plans.map((plan, index) => (
             <div
               key={index}
@@ -92,10 +92,6 @@ export default function PricingSection() {
                   )}
                 </div>
 
-                <p className="text-sm text-muted-foreground mb-6">
-                  {plan.description}
-                </p>
-
                 <Button
                   className={`w-full mb-6 ${
                     plan.highlighted
@@ -119,22 +115,6 @@ export default function PricingSection() {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="mt-16 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-xl p-8 text-center">
-          <h3 className="text-2xl font-bold text-foreground mb-2">
-            {language === "vi"
-              ? "Không chắc chọn gói nào?"
-              : "Not sure which plan?"}
-          </h3>
-          <p className="text-muted-foreground mb-6">
-            {language === "vi"
-              ? "Liên hệ với chúng tôi để được tư vấn miễn phí"
-              : "Contact us for free consultation"}
-          </p>
-          <Button className="bg-primary hover:bg-primary/90">
-            {t.footer.contact}
-          </Button>
         </div>
       </div>
     </section>

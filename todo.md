@@ -99,3 +99,8 @@
 - [x] Cap nhat Pro features: All Mode (Default + Custom), Max 10 cameras, Multi-pass QR detection (99.9%)
 - [x] Bo plan note cho Basic va Pro
 - [x] Bo cac features khong can: Tự động hoá nhận diện QR, Offline mode + Auto sync, Default Mode + Custom Mode
+
+- [x] Xoa description cua moi goi cuoc
+- [x] Cap nhat subtitle: "Chon goi phu hop..." -> "Nguoi ban dong hanh..."
+- [x] Xoa FAQ box
+- [x] Canh giua 3 goi cuoc (Basic, Pro, Enterprise)
