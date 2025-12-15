@@ -58,7 +58,7 @@ export const translations = {
     comparison: {
       title: "ePACK vs Đối Thủ (Realtime QR Scanning)",
       criteria: "Tiêu Chí",
-      competitor: "Đối Thủ (Realtime)",
+      competitor: "Realtime",
       epack: "ePACK (Batch)",
       advantage: "Ưu Điểm ePACK",
       productivity: "Năng Suất",
@@ -194,7 +194,7 @@ export const translations = {
     comparison: {
       title: "ePACK vs Competitors (Real-time QR Scanning)",
       criteria: "Criteria",
-      competitor: "Competitor (Real-time)",
+      competitor: "Real-time",
       epack: "ePACK (Batch)",
       advantage: "ePACK Advantage",
       productivity: "Productivity",
