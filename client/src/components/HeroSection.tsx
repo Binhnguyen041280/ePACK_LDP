@@ -10,8 +10,8 @@ export default function HeroSection() {
   const t = translations[language];
   const [isVideoOpen, setIsVideoOpen] = useState(false);
 
-  // Demo video URL - Replace with your actual YouTube/Vimeo URL
-  const demoVideoUrl = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+  // Demo video URL - ePACK Vietnamese version
+  const demoVideoUrl = "https://youtu.be/Gnwyh4w237U";
 
   return (
     <section id="home" className="relative overflow-hidden bg-white py-20 md:py-32">
