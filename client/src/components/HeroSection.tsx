@@ -96,15 +96,26 @@ export default function HeroSection() {
             </p>
           </div>
 
-          {/* Right Visual - Demo Pricing Image */}
-          <div className="relative h-96 md:h-full min-h-96 flex items-center justify-center">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/10 to-accent/20 rounded-2xl" />
-            <img
-              src="/demo-pricing.png"
-              alt="ePACK Pricing Demo"
-              className="relative z-10 max-w-full h-auto rounded-xl shadow-2xl object-contain"
-            />
-          </div>
+          {/* Right Visual - Demo Pricing Background with Video Overlay */}
+          <button
+            onClick={() => setIsVideoOpen(true)}
+            className="relative h-96 md:h-full min-h-96 rounded-2xl shadow-2xl overflow-hidden group cursor-pointer transition-transform hover:scale-105"
+            style={{
+              backgroundImage: "url('/demo-pricing.png')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+            }}
+          >
+            {/* Overlay with Play Icon and Text */}
+            <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center group-hover:bg-black/40 transition-colors">
+              <div className="w-20 h-20 bg-white/90 rounded-full flex items-center justify-center group-hover:bg-white transition-colors shadow-lg">
+                <Play className="w-10 h-10 text-primary fill-primary" />
+              </div>
+              <p className="text-white font-semibold text-lg mt-4 text-center">
+                {language === "vi" ? "Video giới thiệu" : "Introduction Video"}
+              </p>
+            </div>
+          </button>
         </div>
       </div>
 
