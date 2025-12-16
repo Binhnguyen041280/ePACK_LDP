@@ -96,25 +96,14 @@ export default function HeroSection() {
             </p>
           </div>
 
-          {/* Right Visual - Clickable Video Thumbnail */}
-          <div className="relative h-96 md:h-full min-h-96">
+          {/* Right Visual - Demo Pricing Image */}
+          <div className="relative h-96 md:h-full min-h-96 flex items-center justify-center">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/10 to-accent/20 rounded-2xl" />
-            <button
-              onClick={() => setIsVideoOpen(true)}
-              className="absolute inset-4 bg-white rounded-xl shadow-2xl flex items-center justify-center hover:shadow-3xl transition-shadow cursor-pointer group"
-            >
-              <div className="text-center space-y-4">
-                <div className="w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto flex items-center justify-center group-hover:scale-110 transition-transform">
-                  <Play className="w-10 h-10 text-white fill-white" />
-                </div>
-                <p className="text-muted-foreground font-medium">
-                  {t.hero.demoText}
-                </p>
-                <p className="text-sm text-muted-foreground">
-                  {t.hero.demoSubtext}
-                </p>
-              </div>
-            </button>
+            <img
+              src="/demo-pricing.png"
+              alt="ePACK Pricing Demo"
+              className="relative z-10 max-w-full h-auto rounded-xl shadow-2xl object-contain"
+            />
           </div>
         </div>
       </div>
