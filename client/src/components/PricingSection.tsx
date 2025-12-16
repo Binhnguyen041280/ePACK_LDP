@@ -11,8 +11,8 @@ export default function PricingSection() {
   const plans = [
     {
       name: t.pricing.basic,
-      price: "29.000",
-      priceLabel: language === "vi" ? "₫/30 ngày" : "₫/30 days",
+      price: language === "vi" ? "29.000" : "$3",
+      priceLabel: language === "vi" ? "₫/30 ngày" : "/30 days",
       description: t.pricing.basicDesc,
       features: t.pricing.basicFeatures.split(", "),
       cta: t.pricing.upgrade,
@@ -22,8 +22,8 @@ export default function PricingSection() {
     },
     {
       name: t.pricing.pro,
-      price: "249.000",
-      priceLabel: language === "vi" ? "₫/30 ngày" : "₫/30 days",
+      price: language === "vi" ? "249.000" : "$12",
+      priceLabel: language === "vi" ? "₫/30 ngày" : "/30 days",
       description: t.pricing.proDesc,
       features: t.pricing.proFeatures.split(", "),
       cta: t.pricing.cta,
