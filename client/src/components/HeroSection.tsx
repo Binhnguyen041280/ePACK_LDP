@@ -42,6 +42,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
+              <span className="text-primary font-semibold">Chỉ 1k/ngày: </span>
               {t.hero.subheadline}
             </p>
 
@@ -81,7 +82,7 @@ export default function HeroSection() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-primary text-primary hover:bg-primary/5"
+                className="border-primary text-primary hover:bg-primary/5 hidden"
                 onClick={() => setIsVideoOpen(true)}
               >
                 <Play className="w-4 h-4 mr-2" />
