@@ -29,7 +29,7 @@ export default function HeroSection() {
               {language === "vi" ? (
                 <>
                   ePACK - Đóng Hàng{" "}
-                  <span className="text-primary">Đả Ga</span>, Không lo về{" "}
+                  <span className="text-primary">Thả Ga</span>, Không lo về{" "}
                   <span className="text-secondary">giá</span>
                 </>
               ) : (
