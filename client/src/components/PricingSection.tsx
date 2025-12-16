@@ -98,6 +98,7 @@ export default function PricingSection() {
                       ? "bg-primary hover:bg-primary/90"
                       : "bg-gray-100 text-foreground hover:bg-gray-200"
                   }`}
+                  onClick={() => window.open("https://github.com/Binhnguyen041280/ePACK_packet/releases/latest", "_blank")}
                 >
                   {plan.cta}
                 </Button>

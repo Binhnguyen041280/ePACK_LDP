@@ -24,17 +24,11 @@ export default function CTASection() {
           <Button
             size="lg"
             className="bg-white text-primary hover:bg-gray-100 font-bold px-8"
+            onClick={() => window.open("https://github.com/Binhnguyen041280/ePACK_packet/releases/latest", "_blank")}
           >
             {language === "vi"
               ? "Dùng Thử Miễn Phí Ngay"
               : "Start Free Trial Now"}
-          </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            className="border-white text-white hover:bg-white/10 font-bold px-8"
-          >
-            {language === "vi" ? "Xem Demo Video" : "Watch Demo Video"}
           </Button>
         </div>
 

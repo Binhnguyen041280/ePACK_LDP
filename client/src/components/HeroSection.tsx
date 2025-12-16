@@ -76,17 +76,12 @@ export default function HeroSection() {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-                {t.hero.ctaPrimary}
-              </Button>
               <Button
                 size="lg"
-                variant="outline"
-                className="border-primary text-primary hover:bg-primary/5 hidden"
-                onClick={() => setIsVideoOpen(true)}
+                className="bg-primary hover:bg-primary/90 text-white"
+                onClick={() => window.open("https://github.com/Binhnguyen041280/ePACK_packet/releases/latest", "_blank")}
               >
-                <Play className="w-4 h-4 mr-2" />
-                {t.hero.ctaSecondary}
+                {t.hero.ctaPrimary}
               </Button>
             </div>
 
