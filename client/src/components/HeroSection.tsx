@@ -99,11 +99,13 @@ export default function HeroSection() {
           {/* Right Visual - Demo Pricing Background with Video Overlay */}
           <button
             onClick={() => setIsVideoOpen(true)}
-            className="relative h-96 md:h-full min-h-96 rounded-2xl shadow-2xl overflow-hidden group cursor-pointer transition-transform hover:scale-105"
+            className="relative rounded-2xl shadow-2xl overflow-hidden group cursor-pointer transition-transform hover:scale-105 w-full"
             style={{
               backgroundImage: "url('/demo-pricing.png')",
-              backgroundSize: "cover",
+              backgroundSize: "contain",
               backgroundPosition: "center",
+              backgroundRepeat: "no-repeat",
+              aspectRatio: "16 / 9",
             }}
           >
             {/* Overlay with Play Icon and Text */}
