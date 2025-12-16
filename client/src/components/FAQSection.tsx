@@ -13,6 +13,16 @@ export default function FAQSection() {
         "Không. ePACK chỉ cần camera thường (webcam 200k hoặc điện thoại cũ). Không cần máy quét QR chuyên dụng.",
     },
     {
+      question: "Có thể tra cứu hàng loạt mã vận đơn cùng lúc không?",
+      answer:
+        "Có. Upload file Excel/CSV từ sàn (Shopee, Lazada, TikTok) → Chọn cột mã vận đơn → Hệ thống tự động tìm video. Thay vì 30 phút copy-paste, chỉ cần 1 phút tải file. Hỗ trợ nhiều sàn, tự động nhớ format, dễ cập nhật.",
+    },
+    {
+      question: "Có cần 2 camera (góc rộng + zoom) không?",
+      answer:
+        "Không. ePACK có tính năng zoom thông minh - chỉ cần 1 camera góc rộng. Hệ thống tự động zoom vào QR (1x-4x), kéo-thả xem vùng khác. Tiết kiệm 2-3M đồng, dễ lắp đặt, vẫn chất lượng cao.",
+    },
+    {
       question: "Nếu mất mạng thì sao?",
       answer:
         "ePACK quay local → Làm việc bình thường. Batch upload khi có mạng lại. Uptime 99.9% so với 95% của đối thủ.",
@@ -52,6 +62,16 @@ export default function FAQSection() {
       question: "Do I need a QR code scanner?",
       answer:
         "No. ePACK only needs a regular camera (webcam $8 or old phone). No dedicated QR scanner required.",
+    },
+    {
+      question: "Can I search multiple tracking codes at once?",
+      answer:
+        "Yes. Upload Excel/CSV from platform (Shopee, Lazada, TikTok) → Select tracking code column → System auto-finds videos. Instead of 30 min copy-pasting, just 1 min upload. Multi-platform support, auto-remembers format, easy to update.",
+    },
+    {
+      question: "Do I need 2 cameras (wide-angle + zoom)?",
+      answer:
+        "No. ePACK has smart zoom - only need 1 wide-angle camera. System auto-zooms QR (1x-4x), drag to pan. Save $80-120, easy install, still high quality.",
     },
     {
       question: "What if internet goes down?",
