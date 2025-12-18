@@ -119,6 +119,9 @@ export default function PrivacyPolicy() {
 
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-6">
               <section>
+                <h2 className="text-2xl font-bold text-foreground mb-4">
+                  Introduction
+                </h2>
                 <p>
                   ePACK ("we", "our", or "the App") respects your privacy and is committed to protecting user data. This Privacy Policy explains how we collect, use, and protect information obtained through Google OAuth.
                 </p>
