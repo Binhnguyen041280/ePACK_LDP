@@ -21,9 +21,8 @@ export default function Footer() {
       { label: language === "vi" ? "FAQ" : "FAQ", href: "#faq" },
     ],
     legal: [
-      { label: t.footer.privacy, href: "#privacy" },
-      { label: t.footer.terms, href: "#terms" },
-      { label: language === "vi" ? "Cookie" : "Cookies", href: "#cookies" },
+      { label: t.footer.privacy, href: "/privacy-policy" },
+      { label: t.footer.terms, href: "/terms-of-service" },
     ],
   };
 
@@ -66,6 +65,20 @@ export default function Footer() {
 
         {/* Divider */}
         <div className="border-t border-gray-800 pt-8">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+            {/* Legal Links */}
+            <div className="flex gap-6 text-sm">
+              {footerLinks.legal.map((link) => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
+          </div>
           <div className="flex flex-col md:flex-row items-center justify-between">
             <p className="text-sm text-gray-400 mb-4 md:mb-0">
               {t.footer.copyright}
