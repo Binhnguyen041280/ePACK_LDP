@@ -48,9 +48,9 @@ export default function Footer() {
     ],
     support: [
       { label: t.footer.contact, href: "#contact" },
-      { label: language === "vi" ? "Hỗ Trợ" : "Support", href: "#support" },
-      { label: language === "vi" ? "Tài Liệu" : "Documentation", href: "#docs" },
-      { label: language === "vi" ? "FAQ" : "FAQ", href: "#faq" },
+      { label: t.footer.supportLabel, href: "#support" },
+      { label: t.footer.documentation, href: "#docs" },
+      { label: t.footer.faq, href: "#faq" },
     ],
     legal: [
       { label: t.footer.privacy, href: "/privacy-policy" },

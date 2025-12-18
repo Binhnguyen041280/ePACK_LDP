@@ -42,7 +42,7 @@ export default function HeroSection() {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              <span className="text-primary font-semibold">Chỉ 1k/ngày: </span>
+              <span className="text-primary font-semibold">{t.hero.pricePrefix}</span>
               {t.hero.subheadline}
             </p>
 
@@ -109,7 +109,7 @@ export default function HeroSection() {
                 <Play className="w-10 h-10 text-primary fill-primary" />
               </div>
               <p className="text-white font-semibold text-lg mt-4 text-center">
-                {language === "vi" ? "Video giới thiệu" : "Introduction Video"}
+                {t.hero.demoText}
               </p>
             </div>
           </button>
@@ -121,7 +121,7 @@ export default function HeroSection() {
         isOpen={isVideoOpen}
         onClose={() => setIsVideoOpen(false)}
         videoUrl={demoVideoUrl}
-        title={language === "vi" ? "Demo Video ePACK" : "ePACK Demo Video"}
+        title={t.hero.demVideoTitle}
       />
     </section>
   );

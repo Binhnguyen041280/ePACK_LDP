@@ -11,7 +11,7 @@ export const translations = {
     },
     // Hero Section
     hero: {
-      headline: "ePACK - Đóng Hàng Thả Ga, Nghe Nhạc Đã Tai",
+      headline: "ePACK - Đóng Hàng Thả Ga, Không lo về giá",
       subheadline:
         "Không beep, không màn hình, không stress - Tăng tốc 25-35%, tiết kiệm 60%, hạnh phúc gấp đôi",
       stat1Label: "Tăng Năng Suất",
@@ -23,8 +23,10 @@ export const translations = {
       ctaPrimary: "Dùng Thử Miễn Phí 14 Ngày",
       ctaSecondary: "Xem Demo Video",
       trustBadge: "✅ Hơn 500 seller đã chọn ePACK • Không cần thẻ tín dụng",
-      demoText: "Xem Demo Video",
+      demoText: "Video giới thiệu",
       demoSubtext: "Seller đóng gói thoải mái, nghe nhạc chill",
+      pricePrefix: "Chỉ 1k/ngày: ",
+      demVideoTitle: "Demo Video ePACK",
     },
     // Problem Statement
     problem: {
@@ -100,6 +102,8 @@ export const translations = {
     },
     // Features - New
     features: {
+      mainTitle: "Tính Năng Chính",
+      mainDesc: "Những tính năng giúp bạn tối ưu hóa quy trình đóng gói",
       feature1Title: "Đóng Gói Thả Ga – Để ePACK Lo",
       feature1Desc: "Bạn cứ đóng hàng như mọi ngày. Camera quay lại, hệ thống tự xử lý video trong vòng 1 giờ. Không cần bấm nút, không cần chờ, không phải làm gì thêm.",
       feature1Benefit: "Tăng tốc độ đóng gói 25-35%, nhân viên không bị stress từ tiếng beep liên tục.",
@@ -129,6 +133,9 @@ export const translations = {
       contact: "Liên Hệ",
       privacy: "Chính Sách Bảo Mật",
       terms: "Điều Khoản Dịch Vụ",
+      supportLabel: "Hỗ Trợ",
+      documentation: "Tài Liệu",
+      faq: "FAQ",
       email: "support@epack.vn",
       phone: "+84 (0) 123 456 789",
       address: "Ho Chi Minh City, Vietnam",
@@ -159,8 +166,10 @@ export const translations = {
       ctaPrimary: "Start Free Trial 14 Days",
       ctaSecondary: "Watch Demo Video",
       trustBadge: "✅ 500+ sellers trust ePACK • No credit card required",
-      demoText: "Watch Demo Video",
+      demoText: "Introduction Video",
       demoSubtext: "Sellers pack comfortably, listen to chill music",
+      pricePrefix: "Only $1/day: ",
+      demVideoTitle: "ePACK Demo Video",
     },
     // Problem Statement
     problem: {
@@ -237,6 +246,8 @@ export const translations = {
     },
     // Features - New
     features: {
+      mainTitle: "Key Features",
+      mainDesc: "Features that help you optimize your packing process",
       feature1Title: "Pack Freely – Let ePACK Handle It",
       feature1Desc: "Just pack normally. Camera records, system auto-processes video within 1 hour. No buttons to press, no waiting, nothing extra to do.",
       feature1Benefit: "Boost packing speed 25-35%, employees stress-free from constant beeping.",
@@ -266,6 +277,9 @@ export const translations = {
       contact: "Contact",
       privacy: "Privacy Policy",
       terms: "Terms of Service",
+      supportLabel: "Support",
+      documentation: "Documentation",
+      faq: "FAQ",
       email: "support@epack.vn",
       phone: "+84 (0) 123 456 789",
       address: "Ho Chi Minh City, Vietnam",

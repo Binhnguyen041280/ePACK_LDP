@@ -7,67 +7,67 @@ export default function ComparisonSection() {
   const { language } = useContext(LanguageContext);
   const t = translations[language];
 
-  // Update comparison title and labels
-  const comparisonTitle = language === "vi" ? "ePACK vs Realtime QR Scanning" : "ePACK vs Realtime QR Scanning";
-  const competitorLabel = language === "vi" ? "Realtime QR scanning" : "Realtime QR scanning";
+  // Comparison title and labels from i18n
+  const comparisonTitle = t.comparison.title;
+  const competitorLabel = t.comparison.competitor;
 
   const comparisonData = [
     {
-      criteria: language === "vi" ? "Năng Suất" : "Productivity",
+      criteria: t.comparison.productivity,
       competitor: "40 đơn/giờ",
       epack: "50-55 đơn/giờ",
       advantage: "+25-35%",
     },
     {
-      criteria: language === "vi" ? "Stress Level" : "Stress Level",
+      criteria: t.comparison.stress,
       competitor: "Cao (8/10)",
       epack: "Thấp (3/10)",
       advantage: "-70%",
     },
     {
-      criteria: language === "vi" ? "Training Time" : "Training Time",
+      criteria: t.comparison.training,
       competitor: "5 phút",
       epack: "5 phút",
       advantage: "0%",
     },
     {
-      criteria: language === "vi" ? "Bỏ Sót Đơn" : "Missed Orders",
+      criteria: t.comparison.missedOrders,
       competitor: "1-5%",
       epack: "0.1%",
       advantage: "99.9% accuracy",
     },
     {
-      criteria: language === "vi" ? "Chi Phí Thiết Bị" : "Equipment Cost",
+      criteria: t.comparison.equipmentCost,
       competitor: "1-2M/bàn",
       epack: "200k-500k/bàn",
       advantage: "-70-90%",
     },
     {
-      criteria: language === "vi" ? "Chi Phí Điện/Tháng" : "Monthly Electricity",
+      criteria: t.comparison.electricityCost,
       competitor: "430k",
       epack: "120k",
       advantage: "-310k (-72%)",
     },
     {
-      criteria: language === "vi" ? "Chi Phí Storage/Tháng" : "Monthly Storage",
+      criteria: t.comparison.storageCost,
       competitor: "112k",
       epack: "0-45k",
       advantage: "-67-112k",
     },
     {
-      criteria: language === "vi" ? "Offline Capability" : "Offline Capability",
+      criteria: t.comparison.offline,
       competitor: "❌",
       epack: "✅",
       advantage: "+5% uptime",
     },
     {
-      criteria: language === "vi" ? "AI/ML Support" : "AI/ML Support",
+      criteria: t.comparison.aiSupport,
       competitor: language === "vi" ? "Khó" : "Hard",
       epack: language === "vi" ? "Dễ" : "Easy",
       advantage: language === "vi" ? "Tính năng tốt hơn" : "Better features",
     },
     {
-      criteria: language === "vi" ? "Scalability" : "Scalability",
+      criteria: t.comparison.scalability,
       competitor: language === "vi" ? "Trung bình" : "Medium",
       epack: language === "vi" ? "Cao" : "High",
       advantage: "10x dễ hơn",
