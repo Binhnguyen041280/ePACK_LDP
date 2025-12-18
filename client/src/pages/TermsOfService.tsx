@@ -104,10 +104,10 @@ export default function TermsOfService() {
                 <p>
                   <strong>Email:</strong>{" "}
                   <a
-                    href="mailto:alanngaongo@gmail.com"
+                    href="mailto:binhnguyen041280@gmail.com"
                     className="text-primary hover:underline"
                   >
-                    alanngaongo@gmail.com
+                    binhnguyen041280@gmail.com
                   </a>
                 </p>
               </section>
@@ -210,10 +210,10 @@ export default function TermsOfService() {
                 <p>
                   <strong>Email:</strong>{" "}
                   <a
-                    href="mailto:alanngaongo@gmail.com"
+                    href="mailto:binhnguyen041280@gmail.com"
                     className="text-primary hover:underline"
                   >
-                    alanngaongo@gmail.com
+                    binhnguyen041280@gmail.com
                   </a>
                 </p>
               </section>

@@ -54,11 +54,21 @@ export default function Footer() {
 
           {/* Contact */}
           <div className="mt-6 md:mt-0">
-            <div className="flex items-center gap-2 text-sm">
-              <Mail className="w-4 h-4 text-primary flex-shrink-0" />
-              <a href="mailto:alanngaongo@gmail.com" className="hover:text-white transition-colors">
-                alanngaongo@gmail.com
-              </a>
+            <div className="space-y-2">
+              <div className="flex items-center gap-2 text-sm">
+                <Mail className="w-4 h-4 text-primary flex-shrink-0" />
+                <a href="mailto:binhnguyen041280@gmail.com" className="hover:text-white transition-colors">
+                  binhnguyen041280@gmail.com
+                </a>
+              </div>
+              <div className="flex items-center gap-2 text-sm">
+                <a href="https://www.facebook.com/binh.nguyen.5872" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  Facebook: Binh Nguyen
+                </a>
+              </div>
+              <div className="text-sm text-gray-400">
+                Zalo: Binhnguyen (Quét QR để liên hệ)
+              </div>
             </div>
           </div>
         </div>
