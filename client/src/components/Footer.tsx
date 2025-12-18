@@ -1,7 +1,39 @@
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import { LanguageContext } from "@/contexts/LanguageContext";
 import { translations } from "@/lib/i18n";
-import { Facebook, Instagram, Linkedin, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Youtube, Mail, Phone, MapPin, MessageCircle, X } from "lucide-react";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+
+function ZaloContact() {
+  const [showQR, setShowQR] = useState(false);
+
+  return (
+    <>
+      <button
+        onClick={() => setShowQR(true)}
+        className="flex items-center gap-2 text-sm hover:text-white transition-colors"
+      >
+        <MessageCircle className="w-4 h-4 text-primary flex-shrink-0" />
+        <span>Zalo: Binhnguyen</span>
+      </button>
+
+      <Dialog open={showQR} onOpenChange={setShowQR}>
+        <DialogContent className="max-w-sm">
+          <DialogHeader>
+            <DialogTitle>Quét QR để liên hệ Zalo</DialogTitle>
+          </DialogHeader>
+          <div className="flex justify-center">
+            <img
+              src="/images/zalo-qr.jpg"
+              alt="Zalo QR Code"
+              className="w-full max-w-xs rounded-lg"
+            />
+          </div>
+        </DialogContent>
+      </Dialog>
+    </>
+  );
+}
 
 export default function Footer() {
   const { language } = useContext(LanguageContext);
@@ -54,21 +86,27 @@ export default function Footer() {
 
           {/* Contact */}
           <div className="mt-6 md:mt-0">
-            <div className="space-y-2">
-              <div className="flex items-center gap-2 text-sm">
-                <Mail className="w-4 h-4 text-primary flex-shrink-0" />
-                <a href="mailto:binhnguyen041280@gmail.com" className="hover:text-white transition-colors">
-                  binhnguyen041280@gmail.com
-                </a>
+            <div className="space-y-3">
+              <div className="space-y-1">
+                <div className="flex items-center gap-2 text-sm">
+                  <Mail className="w-4 h-4 text-primary flex-shrink-0" />
+                  <a href="mailto:binhnguyen041280@gmail.com" className="hover:text-white transition-colors">
+                    binhnguyen041280@gmail.com
+                  </a>
+                </div>
+                <div className="flex items-center gap-2 text-sm ml-6">
+                  <a href="mailto:alanngaongo@gmail.com" className="hover:text-white transition-colors">
+                    alanngaongo@gmail.com
+                  </a>
+                </div>
               </div>
               <div className="flex items-center gap-2 text-sm">
+                <Facebook className="w-4 h-4 text-primary flex-shrink-0" />
                 <a href="https://www.facebook.com/binh.nguyen.5872" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
-                  Facebook: Binh Nguyen
+                  Binh Nguyen
                 </a>
               </div>
-              <div className="text-sm text-gray-400">
-                Zalo: Binhnguyen (Quét QR để liên hệ)
-              </div>
+              <ZaloContact />
             </div>
           </div>
         </div>
