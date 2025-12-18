@@ -126,11 +126,8 @@ export default function TermsOfService() {
 
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-6">
               <section>
-                <h2 className="text-2xl font-bold text-foreground mb-4">
-                  Welcome to ePACK
-                </h2>
                 <p>
-                  By accessing or using our application, you agree to the following terms.
+                  Welcome to ePACK. By accessing or using our application, you agree to the following terms.
                 </p>
               </section>
 
